@@ -14,7 +14,8 @@ Primeiro o grupo de ajuda cadastra suas informações de identificação, juntam
 ## **Casos de uso**: 
 - Manutenção das necessidades do grupo (4 casos de uso - CRUD - Create, Read, Delete e Update)
 - Manutenção das doações do doador (4 casos de uso - CRUD - Create, Read, Delete e Update)
-- Buscar Grupo
+- Buscar grupo por nome
+- Buscar grupo por localidade
 
 ## **Telas a projetar em HTML:** 
 - Cadastro do grupo de ajuda
