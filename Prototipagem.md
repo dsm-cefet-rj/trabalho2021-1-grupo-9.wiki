@@ -17,6 +17,9 @@ Primeiro o grupo de ajuda cadastra suas informações de identificação, juntam
 - Buscar Grupo
 
 ## **Telas a projetar em HTML:** 
-- Cadastro de grupo
+- Cadastro do grupo de ajuda
+![Cadastro do grupo de ajuda](<iframe style="border:none" width="800" height="450" src="https://whimsical.com/embed/PadmK41PNeEehvfZdbBg9W"></iframe>)
+
+
 - Cadastro de itens do doador
 - Busca de grupo de ajuda
