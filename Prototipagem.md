@@ -2,10 +2,10 @@
  _INSERIR NOME PARA O SISTEMA_ 
 - Linkar grupos de doação com potenciais doadores por proximidade e itens.
 
-## **Business Case (Contexto onde o sistema está envolvido e como ele gera valor):**
+## **Business Case:**
  Existem no Brasil diversos grupos organizados em prol do bem alheio, que se reúnem para ajudar outros em situação de rua, que estão com fome, com frio, envolvidos com substâncias danosas ao seu próprio corpo e sem alento. Sem muito apoio financeiro, acabam retirando de seus próprios bolsos ou vão às ruas da forma que podem para que o projeto se mantenha. Do outro lado, temos indivíduos que possuem casa, comida, roupa e amor, e que querem ajudar o próximo e não sabem como, ou que simplesmente não conseguem dar o pontapé inicial para isto. O _INSERIR NOME PARA O SISTEMA_ vem para juntar estes dois lados em uma única causa, relacionando os itens que os grupos mais próximos do doador precisam (como roupas de frio, cobertores, alimentos não perecíveis, óleo usado, etc) com os que o doador pode prover. 
 
-## **Processo de Negócio Principal (aquele onde o valor é gerado para o cliente):** 
+## **Processo de Negócio Principal:** 
 Primeiro o grupo de ajuda cadastra suas informações de identificação, juntamente com a sua localização para recebimento das doações e os itens que utiliza em seu projeto. Da mesma forma, o doador irá cadastrar o itens que está disposto a doar. Após isto, o doador realizará uma busca no sistema utilizando seu endereço cadastrado ou algum outro endereço no momento da busca, e o sistema irá trazer os grupos mais próximos da localização informada e quais dos itens que ele está disposto a doar, eles recebem.
 
 ## **Entidades:**
