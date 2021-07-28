@@ -13,7 +13,7 @@ Primeiro o grupo de ajuda cadastra suas informações de identificação, juntam
 
 ## **Casos de uso**: 
 - Manutenção das necessidades do grupo (4 casos de uso - CRUD - Create, Read, Delete e Update)
-- Manutenção das doações do doador (4 casos de uso CRUD)
+- Manutenção das doações do doador (4 casos de uso - CRUD - Create, Read, Delete e Update)
 - Buscar Grupo
 
 ## **Telas a projetar em HTML:** 
