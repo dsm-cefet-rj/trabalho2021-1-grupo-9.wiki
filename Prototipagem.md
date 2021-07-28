@@ -18,11 +18,11 @@ Primeiro o grupo de ajuda cadastra suas informações de identificação, juntam
 
 ## **Telas a projetar em HTML:** 
 - Cadastro do grupo de ajuda
-[![Cadastro-do-grupo---CADASTRO-DO-GRUPOf8ed4b56d1589cea.png](https://imagensbrasil.org/images/2021/07/28/Cadastro-do-grupo---CADASTRO-DO-GRUPOf8ed4b56d1589cea.png)](https://imagensbrasil.org/image/xu5Ts)
+[![Cadastro-do-grupo---CADASTRO-DO-GRUPO5e98a9e3a5d7d68e.png](https://imagensbrasil.org/images/2021/07/28/Cadastro-do-grupo---CADASTRO-DO-GRUPO5e98a9e3a5d7d68e.png)](https://imagensbrasil.org/image/xuVg4)
 
 
 - Cadastro de itens do doador
-[![Cadastro-do-Doador---CADASTRO-DO-DOADOR.png](https://imagensbrasil.org/images/2021/07/28/Cadastro-do-Doador---CADASTRO-DO-DOADOR.png)](https://imagensbrasil.org/image/xuQzo)
+[![Cadastro-do-Doador---CADASTRO-DO-DOADOR75eb115506f0ebad.png](https://imagensbrasil.org/images/2021/07/28/Cadastro-do-Doador---CADASTRO-DO-DOADOR75eb115506f0ebad.png)](https://imagensbrasil.org/image/xuNJa)
 
 - Busca de grupo de ajuda por localidade
 
