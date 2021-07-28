@@ -18,7 +18,7 @@ Primeiro o grupo de ajuda cadastra suas informações de identificação, juntam
 
 ## **Telas a projetar em HTML:** 
 - Cadastro do grupo de ajuda
-[![Cadastro-do-grupo---CADASTRO-DO-GRUPO5e98a9e3a5d7d68e.png](https://imagensbrasil.org/images/2021/07/28/Cadastro-do-grupo---CADASTRO-DO-GRUPO5e98a9e3a5d7d68e.png)](https://imagensbrasil.org/image/xuVg4)
+[![Cadastro-do-grupo---CADASTRO-DO-GRUPO9976ea83d186af9b.png](https://imagensbrasil.org/images/2021/07/28/Cadastro-do-grupo---CADASTRO-DO-GRUPO9976ea83d186af9b.png)](https://imagensbrasil.org/image/xuiLW)
 
 
 - Cadastro de itens do doador
@@ -30,3 +30,4 @@ Primeiro o grupo de ajuda cadastra suas informações de identificação, juntam
 
 
 - Busca de grupo de ajuda por nome
+[![Copy-of-Busca-de-grupo-de-ajuda-por-nome---BUSCA-POR-NOME.png](https://imagensbrasil.org/images/2021/07/28/Copy-of-Busca-de-grupo-de-ajuda-por-nome---BUSCA-POR-NOME.png)](https://imagensbrasil.org/image/xunuA)
