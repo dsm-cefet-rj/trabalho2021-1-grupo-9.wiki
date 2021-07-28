@@ -18,7 +18,7 @@ Primeiro o grupo de ajuda cadastra suas informações de identificação, juntam
 
 ## **Telas a projetar em HTML:** 
 - Cadastro do grupo de ajuda
-![Cadastro do grupo de ajuda](<iframe style="border:none" width="800" height="450" src="https://whimsical.com/embed/PadmK41PNeEehvfZdbBg9W"></iframe>)
+![](https://whimsical.com/cadastro-do-grupo-PadmK41PNeEehvfZdbBg9W)
 
 
 - Cadastro de itens do doador
