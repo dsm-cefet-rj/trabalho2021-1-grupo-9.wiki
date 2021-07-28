@@ -26,7 +26,7 @@ Primeiro o grupo de ajuda cadastra suas informações de identificação, juntam
 
 
 - Busca de grupo de ajuda por localidade
-[![Busca-de-grupo-de-ajuda-por-localidade---BUSCA-POR-LOCALIDADE.png](https://imagensbrasil.org/images/2021/07/28/Busca-de-grupo-de-ajuda-por-localidade---BUSCA-POR-LOCALIDADE.png)](https://imagensbrasil.org/image/xuZt7)
+[![Busca-de-grupo-de-ajuda-por-localidade---BUSCA-POR-LOCALIDADE7747026a31712536.png](https://imagensbrasil.org/images/2021/07/28/Busca-de-grupo-de-ajuda-por-localidade---BUSCA-POR-LOCALIDADE7747026a31712536.png)](https://imagensbrasil.org/image/xu2vL)
 
 
 - Busca de grupo de ajuda por nome
