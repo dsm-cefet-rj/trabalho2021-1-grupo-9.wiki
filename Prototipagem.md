@@ -9,7 +9,9 @@
 Primeiro o grupo de ajuda cadastra suas informações de identificação, juntamente com a sua localização para recebimento das doações e os itens que utiliza em seu projeto. Da mesma forma, o doador irá cadastrar o itens que está disposto a doar. Após isto, o doador realizará uma busca no sistema utilizando seu endereço cadastrado ou algum outro endereço no momento da busca, e o sistema irá trazer os grupos mais próximos da localização informada e quais dos itens que ele está disposto a doar, eles recebem.
 
 ## **Entidades:**
- Grupo, Doador, Item 
+- Grupo 
+- Doador
+- Item 
 
 ## **Casos de uso**: 
 - Manutenção das necessidades do grupo (4 casos de uso - CRUD - Create, Read, Delete e Update)
