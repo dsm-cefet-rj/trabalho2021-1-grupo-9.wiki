@@ -18,7 +18,7 @@ Primeiro o grupo de ajuda cadastra suas informações de identificação, juntam
 
 ## **Telas a projetar em HTML:** 
 - Cadastro do grupo de ajuda
-![](https://photos.app.goo.gl/ZfQtA8wQ9CXiKXHj7)
+[![Prototipagem---CADASTRO-DO-GRUPO.png](https://imagensbrasil.org/images/2021/07/28/Prototipagem---CADASTRO-DO-GRUPO.png)](https://imagensbrasil.org/image/xWvLE)
 
 
 - Cadastro de itens do doador
