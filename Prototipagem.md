@@ -1,6 +1,6 @@
 ## **Nome/Propósito:**
  _INSERIR NOME PARA O SISTEMA_ 
-- Linkar grupos de doação com potenciais doadores por proximidade e itens.
+- Linkar grupos de ajuda que necessitam de doações com potenciais doadores por proximidade e itens.
 
 ## **Business Case:**
  Existem no Brasil diversos grupos organizados em prol do bem alheio, que se reúnem para ajudar outros em situação de rua, que estão com fome, com frio, envolvidos com substâncias danosas ao seu próprio corpo e sem alento. Sem muito apoio financeiro, acabam retirando de seus próprios bolsos ou vão às ruas da forma que podem para que o projeto se mantenha. Do outro lado, temos indivíduos que possuem casa, comida, roupa e amor, e que querem ajudar o próximo e não sabem como, ou que simplesmente não conseguem dar o pontapé inicial para isto. O _INSERIR NOME PARA O SISTEMA_ vem para juntar estes dois lados em uma única causa, relacionando os itens que os grupos mais próximos do doador precisam (como roupas de frio, cobertores, alimentos não perecíveis, óleo usado, etc) com os que o doador pode prover. 
