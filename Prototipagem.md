@@ -24,6 +24,9 @@ Primeiro o grupo de ajuda cadastra suas informações de identificação, juntam
 - Cadastro de itens do doador
 [![Cadastro-do-Doador---CADASTRO-DO-DOADOR75eb115506f0ebad.png](https://imagensbrasil.org/images/2021/07/28/Cadastro-do-Doador---CADASTRO-DO-DOADOR75eb115506f0ebad.png)](https://imagensbrasil.org/image/xuNJa)
 
+
 - Busca de grupo de ajuda por localidade
+[![Busca-de-grupo-de-ajuda-por-localidade---BUSCA-POR-LOCALIDADE.png](https://imagensbrasil.org/images/2021/07/28/Busca-de-grupo-de-ajuda-por-localidade---BUSCA-POR-LOCALIDADE.png)](https://imagensbrasil.org/image/xuZt7)
+
 
 - Busca de grupo de ajuda por nome
