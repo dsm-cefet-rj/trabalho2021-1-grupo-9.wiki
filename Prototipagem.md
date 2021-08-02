@@ -12,6 +12,7 @@ Primeiro o grupo de ajuda cadastra suas informações de identificação, juntam
 - Grupo 
 - Doador
 - Item 
+- Coordenadas
 
 ## **Casos de uso**: 
 - Manutenção das necessidades do grupo (4 casos de uso - CRUD - Create, Read, Delete e Update)
@@ -21,11 +22,11 @@ Primeiro o grupo de ajuda cadastra suas informações de identificação, juntam
 
 ## **Telas a projetar em HTML:** 
 - Cadastro do grupo de ajuda
-[![Cadastro-do-grupo---CADASTRO-DO-GRUPO9976ea83d186af9b.png](https://imagensbrasil.org/images/2021/07/28/Cadastro-do-grupo---CADASTRO-DO-GRUPO9976ea83d186af9b.png)](https://imagensbrasil.org/image/xuiLW)
+[![Cadastro-do-grupo---CADASTRO-DO-GRUPO-v2.png](https://imagensbrasil.org/images/2021/08/02/Cadastro-do-grupo---CADASTRO-DO-GRUPO-v2.png)](https://imagensbrasil.org/image/x4eUa)
 
 
 - Cadastro de itens do doador
-[![Cadastro-do-Doador---CADASTRO-DO-DOADOR75eb115506f0ebad.png](https://imagensbrasil.org/images/2021/07/28/Cadastro-do-Doador---CADASTRO-DO-DOADOR75eb115506f0ebad.png)](https://imagensbrasil.org/image/xuNJa)
+[![Cadastro-do-Doador---CADASTRO-DO-DOADOR-v2.png](https://imagensbrasil.org/images/2021/08/02/Cadastro-do-Doador---CADASTRO-DO-DOADOR-v2.png)](https://imagensbrasil.org/image/x4qb7)
 
 
 - Busca de grupo de ajuda por localidade
