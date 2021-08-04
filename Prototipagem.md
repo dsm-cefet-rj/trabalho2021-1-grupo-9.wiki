@@ -50,7 +50,7 @@ Primeiro o grupo de ajuda cadastra suas informações de identificação, juntam
 
 ## **Matriz Perfil X Funcionalidade**
 |Funcionalidade\Perfil|Grupo|Doador|
-|-|-|-|-|
+|-|-|-|
 |Cadastrar Grupo|**X**||
 |Cadastrar Doador||**X**|
 |Buscar Grupo||**X**|
