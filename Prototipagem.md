@@ -57,3 +57,12 @@ Primeiro o grupo de ajuda cadastra suas informações de identificação, juntam
 |Atualizar Cadastro|**X**|**X**||
 |Criar Doação|||**X**|
 |Ver doação|**X**|**X**||
+
+## **Priorização dos requisitos**
+1. Cadastro de grupo
+2. Cadastro de Doador
+3.Atualizar Cadastro
+4. Criar Doação
+5. Ver Doação
+6. Buscar Grupo
+7. Buscar Doador
