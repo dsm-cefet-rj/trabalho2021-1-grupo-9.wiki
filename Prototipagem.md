@@ -35,3 +35,25 @@ Primeiro o grupo de ajuda cadastra suas informações de identificação, juntam
 
 - Busca de grupo de ajuda por nome
 [![Copy-of-Busca-de-grupo-de-ajuda-por-nome---BUSCA-POR-NOME.png](https://imagensbrasil.org/images/2021/07/28/Copy-of-Busca-de-grupo-de-ajuda-por-nome---BUSCA-POR-NOME.png)](https://imagensbrasil.org/image/xunuA)
+
+## **Matriz CRUD**
+|Funcionalidade\Entidades|Grupo|Doador|Item|Doação|
+|-|-|-|-|-|
+|Cadastrar Grupo|**C**||||
+|Cadastrar Doador||**C**|||
+|Buscar Grupo||**R**|||
+|Buscar Doador|**R**||||
+|Atualizar Cadastro|**U D**|**U D**|||
+|Criar Doação||||**C**|
+|Ver doação|**R**|**R**||**U D**|
+
+## **Matriz Perfil X Funcionalidade**
+|Funcionalidade\Perfil|Grupo|Doador|Doação|
+|-|-|-|-|
+|Cadastrar Grupo|**X**|||
+|Cadastrar Doador||**X**||
+|Buscar Grupo||**X**||
+|Buscar Doador|**X**|||
+|Atualizar Cadastro|**X**|**X**||
+|Criar Doação|||**X**|
+|Ver doação|**X**|**X**||
