@@ -12,7 +12,7 @@ Primeiro o grupo de ajuda cadastra suas informações de identificação, juntam
 - Grupo 
 - Doador
 - Item 
-- Coordenadas
+- Doação
 
 ## **Casos de uso**: 
 - Manutenção das necessidades do grupo (4 casos de uso - CRUD - Create, Read, Delete e Update)
