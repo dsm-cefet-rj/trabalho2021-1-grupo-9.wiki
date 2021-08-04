@@ -46,7 +46,6 @@ Primeiro o grupo de ajuda cadastra suas informações de identificação, juntam
 |Atualizar Cadastro|**U D**|**U D**|||
 |Criar Doação||||**C**|
 |Ver Doação|**R**|**R**||**U D**|
-|Chat|**C R U**|**C R U**||||
 
 ## **Matriz Perfil X Funcionalidade**
 |Funcionalidade\Perfil|Grupo|Doador|Doação|
@@ -58,7 +57,6 @@ Primeiro o grupo de ajuda cadastra suas informações de identificação, juntam
 |Atualizar Cadastro|**X**|**X**||
 |Criar Doação|||**X**|
 |Ver Doação|**X**|**X**||
-|Chat|**X**|**X**||
 
 ## **Priorização dos requisitos**
 1. Cadastro de grupo
@@ -68,4 +66,4 @@ Primeiro o grupo de ajuda cadastra suas informações de identificação, juntam
 5. Ver Doação
 6. Buscar Grupo
 7. Buscar Doador
-8. Chat
+
