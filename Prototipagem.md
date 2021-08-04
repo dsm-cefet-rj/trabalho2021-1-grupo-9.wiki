@@ -56,7 +56,7 @@ Primeiro o grupo de ajuda cadastra suas informações de identificação, juntam
 |Buscar Grupo||**X**|
 |Buscar Doador|**X**||
 |Atualizar Cadastro|**X**|**X**|
-|Criar Doação|**X**|**X**|
+|Criar Doação||**X**|
 |Ver Doação|**X**|**X**|
 |Chat|**X**|**X**|
 
