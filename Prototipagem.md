@@ -37,8 +37,8 @@ Primeiro o grupo de ajuda cadastra suas informações de identificação, juntam
 [![Copy-of-Busca-de-grupo-de-ajuda-por-nome---BUSCA-POR-NOME.png](https://imagensbrasil.org/images/2021/07/28/Copy-of-Busca-de-grupo-de-ajuda-por-nome---BUSCA-POR-NOME.png)](https://imagensbrasil.org/image/xunuA)
 
 ## **Matriz CRUD**
-|Funcionalidade\Entidades|Grupo|Doador|Item|Doação|
-|-|-|-|-|-|
+|Funcionalidade\Entidades|Grupo|Doador|Item|Doação|Chat|
+|-|-|-|-|-|-|
 |Cadastrar Grupo|**C**||||
 |Cadastrar Doador||**C**|||
 |Buscar Grupo||**R**|||
@@ -48,15 +48,15 @@ Primeiro o grupo de ajuda cadastra suas informações de identificação, juntam
 |Ver Doação|**R**|**R**||**U D**|
 
 ## **Matriz Perfil X Funcionalidade**
-|Funcionalidade\Perfil|Grupo|Doador|Doação|
-|-|-|-|-|
-|Cadastrar Grupo|**X**|||
-|Cadastrar Doador||**X**||
-|Buscar Grupo||**X**||
-|Buscar Doador|**X**|||
-|Atualizar Cadastro|**X**|**X**||
-|Criar Doação|||**X**|
-|Ver Doação|**X**|**X**||
+|Funcionalidade\Perfil|Grupo|Doador|
+|-|-|-|
+|Cadastrar Grupo|**X**||
+|Cadastrar Doador||**X**|
+|Buscar Grupo||**X**|
+|Buscar Doador|**X**||
+|Atualizar Cadastro|**X**|**X**|
+|Criar Doação||**X**|
+|Ver Doação|**X**|**X**|
 
 ## **Priorização dos requisitos**
 1. Cadastro de grupo
