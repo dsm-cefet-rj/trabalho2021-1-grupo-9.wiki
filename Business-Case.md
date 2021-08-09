@@ -9,7 +9,7 @@ Para projeções pessimistas, o payback não acontece em 24 meses.
 
 A Projeção de Fluxo pode ser encontrada na íntegra neste link: [Projeção de Fluxo - Projeto Grupo 9](https://docs.google.com/spreadsheets/d/1KBBG7OHJFViZ0mB6WCFqL8UAN_oiyW3ncAPMuk0ROC0/edit?usp=sharing)
 
-## Opções de Resolver o Contexto Funanceiro
+## Opções de Resolver o Contexto Financeiro
 Para atingir viabilidade foi preciso moderadamente:
 - Reduzir custos de salário
 - Aumentar preço dos planos
@@ -18,7 +18,7 @@ Mas outra bordagem poderia ser tomada: imaginar novas formas de atrair clientes 
 
 Nota: doadores não são clientes para esse negócio, mas sim, clientes das ONGS, é necessário pensar em formas de fazer bom uso do tráfego.
 
-##Benefícios do Projeto
+## Benefícios do Projeto
 1. O projeto beneficiará diretamente as pessoas em necessidade, que receberão as doações. 
 2. Com os endereços dos doadores e ONGs/Centros de Doação, o projeto é um facilitador no encontro destes na região próxima do doador. Isso incentiva uma primeira doação ou o aumento da frequência de doações.
 3. Com o foco em grupos de ajuda o projeto trará maior visibilidade para ONGs/Centros de Doação de pequeno porte.
