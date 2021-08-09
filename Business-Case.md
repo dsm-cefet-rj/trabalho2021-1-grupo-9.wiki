@@ -24,7 +24,7 @@ Nota: doadores não são clientes para esse negócio, mas sim, clientes das ONGS
 3. Com o foco em grupos de ajuda o projeto trará maior visibilidade para ONGs/Centros de Doação de pequeno porte.
 4. Além disso, a seleção que o Centro de Doação pode fazer de quais itens são mais necessários evita acúmulos de recursos e torna auxílios com itens emergenciais mais eficientes.
 
-##Riscos do Projeto
+## Riscos do Projeto
 1. O risco de pessoal do projeto se dá pelo fato das pessoas poderem largar o projeto a qualquer momento sem consequências.
 2. O projeto possui um risco na aquisição dos seus primeiros usuários. Pois, como a aplicação ainda não possui usuários ela não tem apelo para que as ONGs se cadastrem espontaneamente e como o projeto não possui ONGs cadastradas / possuirá poucas, também não vai ter muito apelo para os usuários por ser difícil ter um projeto próximo para que ele apoie.
 3. Escassez de editais de apoio a causas sociais pode vir a ser um risco ao projeto, pois essa pode ser uma fonte de recursos importante do projeto.
