@@ -7,6 +7,8 @@ Do ponto de vista financeiro, é possível obter lucro com gastos pontuais em m�
 Para projeções otimistas, o payback vem em apenas 3 meses, considerando acesso constante de doadores e clientes constantes (ONGs) independente da opção de "plano" (uma taxa de espaço na plataforma para as ONGs) escolhida.
 Para projeções pessimistas, o payback não acontece em 24 meses.
 
+![PF - Graph](https://i.postimg.cc/B6fsr5f4/Capturar.png)
+
 A Projeção de Fluxo pode ser encontrada na íntegra neste link: [Projeção de Fluxo - Projeto Grupo 9](https://docs.google.com/spreadsheets/d/1KBBG7OHJFViZ0mB6WCFqL8UAN_oiyW3ncAPMuk0ROC0/edit?usp=sharing)
 
 ## Opções de Resolver o Contexto Financeiro
