@@ -1,24 +1,13 @@
 # PROJETO 9 - Business Case
 
-O Projeto de Plataforma de Doações de Itens é um projeto sem fins lucrativos que busca solucionar problemas de visibilidade de organizações de auxilio a pessoas carentes. Como negócio, o Projeto possui como problemas atuais a inabilidade se manter estável financeiramente e há três opções que se encaixam como solução.
+O Projeto de Plataforma de Doações de Itens é um projeto sem fins lucrativos que busca solucionar problemas de visibilidade de organizações de auxilio a pessoas carentes, além de simplificar o processo de doação para o doador. Como negócio, o Projeto possui como problemas atuais a inabilidade se manter estável financeiramente e há três opções que se encaixam como solução.
 
-## Motivos de seguir com o Projeto
-Do ponto de vista financeiro, é possível obter lucro com gastos pontuais em mídia paga, através de redes sociais como o Instagram, e uma retenção de salário nos seis primeiros meses. Desta forma, o payback vem em torno de 5 meses. Após esse período é possível gastar com salários (R$4.500 - R$3.500) para os trabalhadores. Isto é, para projeção provável.
-Para projeções otimistas, o payback vem em apenas 3 meses, considerando acesso constante de doadores e clientes constantes (ONGs) independente da opção de "plano" (uma taxa de espaço na plataforma para as ONGs) escolhida.
-Para projeções pessimistas, o payback não acontece em 24 meses.
+## Business Case
+A realidade do terceiro setor no Brasil é que ele ainda é algo relativamente emergente, visto que as organizações não-governamentais mais antigas datam dos anos 1980. Com esse contexto, muitas entidades ainda não possuem mesmo assessoria para continuar sua missão, segundo pesquisa do IBGE, o número de ONGs no território nacional teve uma queda de 16,5% entre 2010 e 2016.
+Acompanhando a mudança do uso da internet, para divulgação, entretenimento e produtividade, as entidades sem fins lucrativos começaram a usar também desta ferramenta. Em 2020, 96% das ONGs existentes no período usavam a internet para suas atividades diárias mas são poucas as que que tem reconhecimento amplo. Grande parte das ONGs brasileiras são concentradas na região sudeste do país e mesmo que algumas conseguem suprir a necessidade de se modernizar pela redes sociais (Sampaio, 2005) engajando doadores distantes, muitas podem acabar ofuscadas à nível de bairro.
+O objetivo do **Projeto 9** é conectar doadores às ONGs mais próximas e oferecer a ambos (doador e ONG) ferramentas e praticidade.
 
-![PF - Graph](https://i.postimg.cc/B6fsr5f4/Capturar.png)
-
-A Projeção de Fluxo pode ser encontrada na íntegra neste link: [Projeção de Fluxo - Projeto Grupo 9](https://docs.google.com/spreadsheets/d/1KBBG7OHJFViZ0mB6WCFqL8UAN_oiyW3ncAPMuk0ROC0/edit?usp=sharing)
-
-## Opções de Resolver o Contexto Financeiro
-Para atingir viabilidade foi preciso moderadamente:
-- Reduzir custos de salário
-- Aumentar preço dos planos
-
-Mas outra bordagem poderia ser tomada: imaginar novas formas de atrair clientes ONGS
-
-Nota: doadores não são clientes para esse negócio, mas sim, clientes das ONGS, é necessário pensar em formas de fazer bom uso do tráfego.
+A Projeção de Fluxo pode ser encontrada na íntegra neste link: [Projeção de Fluxo - Projeto Grupo 9](https://docs.google.com/spreadsheets/d/1q-Ue-LGf1QQdpFrWbcZjvkHuJeShvSJ9pvL6TQjncGo/edit?usp=sharing)
 
 ## Benefícios do Projeto
 1. O projeto beneficiará diretamente as pessoas em necessidade, que receberão as doações. 
