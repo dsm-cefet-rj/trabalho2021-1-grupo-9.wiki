@@ -96,3 +96,10 @@ Para os riscos desconhecidos, visto sua escassez nesta fase inicial, foi estimad
 | --- | ----------------------- |
 | 20% |      R$ 138.251,65      |
 
+⠀
+
+### Orçamento
+
+O orçamento leva em consideração os custos necessários e alguns riscos do projeto e revela ser necessário um valor de investimento de:
+
+|R$ 138.251,65|
