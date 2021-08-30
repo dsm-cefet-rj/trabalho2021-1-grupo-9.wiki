@@ -1,5 +1,7 @@
 ## Estimativa dos Custos
 
+|                           aDSAD                            |
+| ---------------------------------------------------------- |
 |     Staff    |       Tipo      | QTD |    Mensal   |   HH  |
 | ------------ |  -------------  |  -  | ----------- | ----- |
 |  Programador | Variado, Direto |  4  | R$ 2.693,00 |R$ 4,01|
