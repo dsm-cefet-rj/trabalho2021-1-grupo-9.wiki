@@ -105,7 +105,7 @@ Para os riscos desconhecidos, visto sua escassez nesta fase inicial, foi estimad
 
 |  %  |    Reserva Gerencial    |
 | --- | ----------------------- |
-| 20% |      R$ 137.540,25      |
+|  5% |      R$ 120.347,72      |
 
 ⠀
 
@@ -115,7 +115,7 @@ O orçamento leva em consideração os custos calculados e alguns riscos do proj
 
 |  Orçamento Estimado  |
 | -------------------- |
-|    R$ 137.540,25     |
+|    R$ 120.347,72     |
 
 ⠀
 
