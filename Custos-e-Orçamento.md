@@ -23,21 +23,21 @@ Avaliando os Pacotes de Trabalho baseado no [Business Case](https://github.com/d
 
 ---
 
-Planejamento e Prototipagem
+**Planejamento e Prototipagem**
 
 |     Staff     |    Pacote   |
 | ------------- | ----------- |
 |  Programador  |  R$ 961,79  |
 |    Gerente    |  R$ 929,29  |
 
-Frontend
+**Frontend**
 
 |     Staff     |    Pacote   |
 | ------------- | ----------- |
 |  Programador  | R$ 2.244,17 |
 |    Gerente    | R$ 2.168,33 |
 
-Backend e Banco de Dados
+**Backend e Banco de Dados**
 
 |     Staff     |    Pacote   |
 | ------------- | ----------- |
