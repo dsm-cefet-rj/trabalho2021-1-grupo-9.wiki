@@ -28,7 +28,7 @@ Avaliando os Pacotes de Trabalho baseado no [Business Case](https://github.com/d
 |  Programador  |  R$ 961,79  |
 |    Gerente    |  R$ 929,29  |
 
-Total: R$ 1.891,07
+Total: **R$ 1.891,07**
 
 **Frontend**
 
@@ -37,7 +37,7 @@ Total: R$ 1.891,07
 |  Programador  | R$ 2.244,17 |
 |    Gerente    | R$ 2.168,33 |
 
-Total: R$ 4.412,50
+Total: **R$ 4.412,50**
 
 **Backend e Banco de Dados**
 
@@ -46,4 +46,4 @@ Total: R$ 4.412,50
 |  Programador  | R$ 2.003,72 |
 |    Gerente    | R$ 1.936,01 |
 
-Total: R$ 3.939,73
+Total: **R$ 3.939,73**
