@@ -10,8 +10,6 @@ Contabilizando todos os custos do projeto.
 |    Gerente   |   Fixo, Direto  |  4  | R$ 2.602,00 |R$ 3,87|
 |    Vendedor  | Variado, Direto |  2  | R$ 1.900,00 |R$ 2,83|
 
----
-
 **Adicionais**
 |          Recursos        |    Tipo   |      Mensal     |
 | ------------------------ | --------- | --------------- |
@@ -32,8 +30,6 @@ Avaliando os Pacotes de Trabalho baseado no [Business Case](https://github.com/d
 
 Total: R$ 1.891,07
 
----
-
 **Frontend**
 
 |     Staff     |    Pacote   |
@@ -42,8 +38,6 @@ Total: R$ 1.891,07
 |    Gerente    | R$ 2.168,33 |
 
 Total: R$ 4.412,50
-
----
 
 **Backend e Banco de Dados**
 
