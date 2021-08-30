@@ -3,7 +3,7 @@
 ### Contabilizando
 
 Contabilizando todos os custos do projeto.
-⠀
+
 ⠀
 
 **Equipe**
@@ -12,6 +12,7 @@ Contabilizando todos os custos do projeto.
 |  Programador | Variado, Direto |  4  | R$ 2.693,00 |R$ 4,01|
 |    Gerente   |   Fixo, Direto  |  4  | R$ 2.602,00 |R$ 3,87|
 |    Vendedor  | Variado, Direto |  2  | R$ 1.900,00 |R$ 2,83|
+
 ⠀
 
 **Custos Adicionais**
