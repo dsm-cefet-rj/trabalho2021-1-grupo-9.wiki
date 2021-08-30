@@ -4,7 +4,7 @@
 
 Contabilizando todos os custos do projeto.
 
---
+---
 
 **Equipe**
 |     Staff    |       Tipo      | QTD |    Mensal   |   HH  |
@@ -18,6 +18,7 @@ Contabilizando todos os custos do projeto.
 | ------------------------ | --------- | --------------- |
 |  Mídia Paga (Instagram)  |  Variado  |   R$ 80.000,00  |
 |         Domínio          |   Fixo    |    R$ 40,00     |
+
 ---
 
 ### Pacotes de Trabalho e Atividades
@@ -33,6 +34,7 @@ Avaliando os Pacotes de Trabalho baseado no [Business Case](https://github.com/d
 Total: **64 dias**
 
 Usando [DIAS x CARGA x QTD x HH] para o calculo e considerando uma carga horária (CARGA) de 6h por dia:
+---
 
 **Planejamento e Prototipagem**
 
@@ -60,6 +62,8 @@ Total: **R$ 4.412,50**
 |    Gerente    | R$ 1.936,01 |
 
 Total: **R$ 3.939,73**
+
+---
 
 ## Estimativa do Orçamento
 
