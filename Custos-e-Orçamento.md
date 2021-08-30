@@ -6,7 +6,7 @@
 |    Gerente   |   Fixo, Direto  |  4  | R$ 2.602,00 |R$ 3,87|
 |    Vendedor  | Variado, Direto |  2  | R$ 1.900,00 |R$ 2,83|
 
-|          Recursos        |      Mensal     |
-| ------------------------ | --------------- |
-|  Mídia Paga (Instagram)  |   R$ 80.000,00  |
-|         Domínio          |    R$ 40,00     |
+|          Recursos        |    Tipo   |      Mensal     |
+| ------------------------ | --------- | --------------- |
+|  Mídia Paga (Instagram)  |  Variado  |   R$ 80.000,00  |
+|         Domínio          |   Fixo    |    R$ 40,00     |
