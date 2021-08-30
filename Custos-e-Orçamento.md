@@ -18,7 +18,7 @@ Contabilizando todos os custos do projeto.
 
 ---
 
-Avaliando os Pacotes de Trabalho baseado no [Business Case](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-9/wiki/Business-Case).
+Avaliando os Pacotes de Trabalho baseado no [Business Case](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-9/wiki/Business-Case). Considerando uma carga horária de 6h por dia.
 
 
 **Planejamento e Prototipagem**
