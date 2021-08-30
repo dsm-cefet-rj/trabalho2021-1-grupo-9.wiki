@@ -47,10 +47,10 @@ Usando [DIAS x CARGA x QTD x HH] para o calculo e considerando uma carga horári
 
 |     Staff     |    Pacote   |
 | ------------- | ----------- |
-|  Programador  |  R$ 961,79  |
-|    Gerente    |  R$ 929,29  |
+|  Programador  |  R$ 962,40  |
+|    Gerente    |  R$ 928,80  |
 
-Total: **R$ 1.891,07**
+Total: **R$ 1.891,20**
 
 ⠀
 
@@ -58,10 +58,10 @@ Total: **R$ 1.891,07**
 
 |     Staff     |    Pacote   |
 | ------------- | ----------- |
-|  Programador  | R$ 2.244,17 |
-|    Gerente    | R$ 2.168,33 |
+|  Programador  | R$ 2.245,60 |
+|    Gerente    | R$ 2.167,20 |
 
-Total: **R$ 4.412,50**
+Total: **R$ 4.412,80**
 
 ⠀
 
@@ -69,35 +69,40 @@ Total: **R$ 4.412,50**
 
 |     Staff     |    Pacote   |
 | ------------- | ----------- |
-|  Programador  | R$ 2.003,72 |
-|    Gerente    | R$ 1.936,01 |
+|  Programador  | R$ 2.005,00 |
+|    Gerente    | R$ 1.935,00 |
 
-Total: **R$ 3.939,73**
+Total: **R$ 3.940,00**
 
 ⠀
+
+O Time de Vendas não atua diretamente no desenvolvimento do projeto, portanto não está incluso nos Pacotes de Trabalho.
+
+|    Staff   |  R$(65 dias)  |
+| ---------- | ------------- |
+| Vendedores |  R$ 1.839,50  |
 
 ---
 
 ## Estimativa do Orçamento
 Os Custos Necessários são compostos da soma dos custos por Pacote de Trabalho e também dos investimentos restantes:
 
-- Vendedores: R$ 1.900, por 2 meses (R$ 3.800)
 - Domínio: R$ 40/mês, por 2 meses (R$ 80)
 - Marketing R$ 80 mil, no terceiro mês
 
-Soma das Estimativas: (R$ 1.891,07 + R$ 4.412,50 + R$ 3.939,73) + (2 * R$ 40) + R$ 80.000 = **R$ 92.167,77**
+Soma das Estimativas: (R$ 1.891,20 + R$ 4.412,80 + R$ 3.940,00 + R$ 1.839,50) + (2 * R$ 40,00) + R$ 80.000,00 = **R$ 92.163,50**
 
 Refletindo nos [Riscos Conhecidos do Projeto](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-9/wiki/Business-Case#riscos-do-projeto), foi estimado uma reserva de contingência relacionada aos riscos conhecidos, relativamente alta, de 25%.
 
 |  %  | Reserva de Contingência |
 | --- | ----------------------- |
-| 25% |      R$ 115.209,71      |
+| 25% |      R$ 115.204,38      |
 
 Para os riscos desconhecidos, visto sua escassez nesta fase inicial, foi estimado 20% do montante.
 
 |  %  |    Reserva Gerencial    |
 | --- | ----------------------- |
-| 20% |      R$ 138.251,65      |
+| 20% |      R$ 138.245,25      |
 
 ⠀
 
@@ -107,4 +112,4 @@ O orçamento leva em consideração os custos necessários e alguns riscos do pr
 
 |  Orçamento Estimado  |
 | -------------------- |
-|    R$ 138.251,65     |
+|    R$ 138.245,25     |
