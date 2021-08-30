@@ -79,7 +79,7 @@ Total: **R$ 3.939,73**
 ---
 
 ## Estimativa do Orçamento
-Os Custos Necessários são compostos da soma dos custos por Pacote de Trabalho, dos investimentos em:
+Os Custos Necessários são compostos da soma dos custos por Pacote de Trabalho e também dos investimentos restantes:
 
 - Vendedores: R$ 1.900, por 2 meses
 - Domínio: R$ 40/mês, por 2 meses
