@@ -23,8 +23,9 @@ Avaliando os Pacotes de Trabalho baseado no [Business Case](https://github.com/d
 
 ---
 
-| Planejamento e Prototipagem |
+Planejamento e Prototipagem
 
+| --------------------------- |
 |  Programador  |  R$ 961,79  |
 |    Gerente    |  R$ 929,29  |
 
