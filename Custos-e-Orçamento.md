@@ -1,7 +1,6 @@
 ## Estimativa dos Custos
 
 ### Custos Necessários
-
 Contabilizando todos os custos do projeto.
 
 ⠀
@@ -26,7 +25,6 @@ Contabilizando todos os custos do projeto.
 ---
 
 ### Avaliação de Pacotes de Trabalho e Atividades
-
 Avaliando os Pacotes de Trabalho baseado no [Business Case](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-9/wiki/Business-Case).
 
 ⠀
@@ -81,8 +79,9 @@ Total: **R$ 3.939,73**
 ---
 
 ## Estimativa do Orçamento
+Os Custos Necessários são compostos da soma dos custos por Pacote de Trabalho e dos investimentos em Domínio (R$ 40/mês), por 2 meses, e em Marketing (R$ 80 mil) no terceiro mês.
 
-Soma das Estimativas: **R$ 92.167,77**
+Soma das Estimativas: (R$ 1.891,07 + R$ 4.412,50 + R$ 3.939,73) + (2 * R$ 40) + R$ 80.000 = **R$ 92.167,77**
 
 Refletindo nos [Riscos Conhecidos do Projeto](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-9/wiki/Business-Case#riscos-do-projeto), foi estimado uma reserva de contingência relacionada aos riscos conhecidos, relativamente alta, de 25%.
 
