@@ -4,7 +4,7 @@
 
 Contabilizando todos os custos do projeto.
 
-----
+--
 
 **Equipe**
 |     Staff    |       Tipo      | QTD |    Mensal   |   HH  |
