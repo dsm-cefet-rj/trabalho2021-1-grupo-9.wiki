@@ -18,9 +18,16 @@ Contabilizando todos os custos do projeto.
 
 ---
 
-Avaliando os Pacotes de Trabalho baseado no [Business Case](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-9/wiki/Business-Case) e considerando uma carga horária de 6h por dia.
+Avaliando os Pacotes de Trabalho baseado no [Business Case](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-9/wiki/Business-Case).
 
-Usando [DIAS x HORAS x QTD x HH] para o calculo.
+|     Pacotes de Trabalho     | Dias |
+| Planejamento e Prototipagem |  12  |
+|           Frontend          |  28  |
+|           Backtend          |  25  |
+
+Total: **64 dias**
+
+Usando [DIAS x CARGA x QTD x HH] para o calculo e considerando uma carga horária (CARGA) de 6h por dia.
 
 
 **Planejamento e Prototipagem**
