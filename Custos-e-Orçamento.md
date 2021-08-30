@@ -2,7 +2,6 @@
 
 Contabilizando todos os custos do projeto.
 
----
 
 **Equipe**
 |     Staff    |       Tipo      | QTD |    Mensal   |   HH  |
@@ -23,7 +22,6 @@ Contabilizando todos os custos do projeto.
 
 Avaliando os Pacotes de Trabalho baseado no [Business Case](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-9/wiki/Business-Case).
 
----
 
 **Planejamento e Prototipagem**
 
