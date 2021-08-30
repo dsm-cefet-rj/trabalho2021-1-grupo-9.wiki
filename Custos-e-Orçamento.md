@@ -113,3 +113,7 @@ O orçamento leva em consideração os custos necessários e alguns riscos do pr
 |  Orçamento Estimado  |
 | -------------------- |
 |    R$ 138.245,25     |
+
+---
+
+Uma planilha a respeito do Orçamento pode ser conferida na íntegra neste link: [Planejamento dos Custos - Projeto Grupo 9](https://docs.google.com/spreadsheets/d/1q-Ue-LGf1QQdpFrWbcZjvkHuJeShvSJ9pvL6TQjncGo/edit?usp=sharing)
