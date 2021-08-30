@@ -57,3 +57,7 @@ Total: **R$ 4.412,50**
 |    Gerente    | R$ 1.936,01 |
 
 Total: **R$ 3.939,73**
+
+## Estimativa do Orçamento
+
+Refletindo nos [Riscos do Projeto](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-9/wiki/Business-Case#riscos-do-projeto)
