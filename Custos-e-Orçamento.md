@@ -62,4 +62,12 @@ Total: **R$ 3.939,73**
 
 Refletindo nos [Riscos Conhecidos do Projeto](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-9/wiki/Business-Case#riscos-do-projeto), foi estimado uma reserva de contingência relacionada aos riscos conhecidos, relativamente alta, de 25%.
 
-Para os riscos desconhecidos, visto sua escassez nesta fase inicial, de 20%
+Para os riscos desconhecidos, visto sua escassez nesta fase inicial, foi estimado 20% do montante.
+
+|  %  | Reserva de Contingência |
+| --- | ----------------------- |
+| 25% |      R$ 115.209,71      |
+
+|  %  |    Reserva Gerencial    |
+| --- | ----------------------- |
+| 20% |      R$ 138.251,65      |
