@@ -4,6 +4,7 @@
 
 Contabilizando todos os custos do projeto.
 
+---
 
 **Equipe**
 |     Staff    |       Tipo      | QTD |    Mensal   |   HH  |
@@ -17,6 +18,7 @@ Contabilizando todos os custos do projeto.
 | ------------------------ | --------- | --------------- |
 |  Mídia Paga (Instagram)  |  Variado  |   R$ 80.000,00  |
 |         Domínio          |   Fixo    |    R$ 40,00     |
+---
 
 ### Pacotes de Trabalho e Atividades
 
