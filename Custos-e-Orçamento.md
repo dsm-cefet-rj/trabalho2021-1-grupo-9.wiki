@@ -6,7 +6,7 @@ Contabilizando todos os custos do projeto.
 ⠀
 
 **Equipe**
-|     Staff    |       Tipo      | QTD |    Mensal   |   HH  |
+|     Staff    |       Tipo      | QTD |    Mensal   |   H$  |
 | ------------ |  -------------  |  -  | ----------- | ----- |
 |  Programador | Variado, Direto |  4  | R$ 2.693,00 |R$ 4,01|
 |    Gerente   |   Fixo, Direto  |  4  | R$ 2.602,00 |R$ 3,87|
