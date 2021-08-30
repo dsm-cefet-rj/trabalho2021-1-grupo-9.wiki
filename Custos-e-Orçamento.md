@@ -15,4 +15,6 @@ Contabilizando todos os custos do projeto.
 |  Mídia Paga (Instagram)  |  Variado  |   R$ 80.000,00  |
 |         Domínio          |   Fixo    |    R$ 40,00     |
 
+---
+
 Avaliando os Pacotes de Trabalho baseado no [Business Case](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-9/wiki/Business-Case).
