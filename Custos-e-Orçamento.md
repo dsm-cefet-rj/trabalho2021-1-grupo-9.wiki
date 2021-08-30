@@ -30,12 +30,16 @@ Planejamento e Prototipagem
 |  Programador  |  R$ 961,79  |
 |    Gerente    |  R$ 929,29  |
 
-|          Frontend           |
+Frontend
 
+|     Staff     |    Pacote   |
+| ------------- | ----------- |
 |  Programador  | R$ 2.244,17 |
 |    Gerente    | R$ 2.168,33 |
 
-|  Backend e Banco de Dados   |
+Backend e Banco de Dados
 
+|     Staff     |    Pacote   |
+| ------------- | ----------- |
 |  Programador  | R$ 2.003,72 |
 |    Gerente    | R$ 1.936,01 |
