@@ -21,11 +21,14 @@ Contabilizando todos os custos do projeto.
 |  Mídia Paga (Instagram)  |  Variado  |   R$ 80.000,00  |
 |         Domínio          |   Fixo    |    R$ 40,00     |
 
+⠀
+
 ---
 
 ### Pacotes de Trabalho e Atividades
 
 Avaliando os Pacotes de Trabalho baseado no [Business Case](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-9/wiki/Business-Case).
+
 ⠀
 
 |     Pacotes de Trabalho     | Dias |
@@ -50,6 +53,7 @@ Usando [DIAS x CARGA x QTD x HH] para o calculo e considerando uma carga horári
 |    Gerente    |  R$ 929,29  |
 
 Total: **R$ 1.891,07**
+
 ⠀
 
 **Frontend**
@@ -60,6 +64,7 @@ Total: **R$ 1.891,07**
 |    Gerente    | R$ 2.168,33 |
 
 Total: **R$ 4.412,50**
+
 ⠀
 
 **Backend e Banco de Dados**
@@ -70,6 +75,7 @@ Total: **R$ 4.412,50**
 |    Gerente    | R$ 1.936,01 |
 
 Total: **R$ 3.939,73**
+
 ⠀
 
 ---
