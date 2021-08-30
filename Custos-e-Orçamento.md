@@ -18,7 +18,7 @@ Contabilizando todos os custos do projeto.
 |          Recursos        |    Tipo   |      Mensal     |
 | ------------------------ | --------- | --------------- |
 |  Mídia Paga (Instagram)  |  Variado  |   R$ 80.000,00  |
-|         Domínio          |   Fixo    |    R$ 40,00     |
+|         Domínio          |   Fixo    |   R$ 40,00/ano  |
 |       Hospedagem         |   Fixo    |   R$ 110,00     |
 
 ⠀
@@ -90,22 +90,22 @@ O Time de Vendas não atua diretamente no desenvolvimento do projeto, portanto n
 ## Estimativa do Orçamento
 Os Custos Necessários são compostos da soma dos custos por Pacote de Trabalho e também dos investimentos restantes:
 
-- Custos do Site: (R$ 3,33 + R$ 110)/mês, por 2 meses (R$ 226,66)
+- Custos do Site: R$ 40,00 + R$ 110,00/mês (2 meses) = R$ 260,00
 - Marketing R$ 80 mil, no terceiro mês
 
-Soma das Estimativas: (R$ 1.891,20 + R$ 4.412,80 + R$ 3.940,00 + R$ 1.839,50) + R$ 266,66 + R$ 80.000,00 = **R$ 92.310,16**
+Soma das Estimativas: (R$ 1.891,20 + R$ 4.412,80 + R$ 3.940,00 + R$ 1.839,50) + R$ 260,00 + R$ 80.000,00 = **R$ 92.343,50**
 
 Refletindo nos [Riscos Conhecidos do Projeto](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-9/wiki/Business-Case#riscos-do-projeto), foi estimado uma reserva de contingência relacionada aos riscos conhecidos, relativamente alta, de 25%.
 
 |  %  | Reserva de Contingência |
 | --- | ----------------------- |
-| 25% |      R$ 115.387,70      |
+| 25% |      R$ 115.429,38      |
 
 Para os riscos desconhecidos, visto sua escassez nesta fase inicial, foi estimado 20% do montante.
 
 |  %  |    Reserva Gerencial    |
 | --- | ----------------------- |
-| 20% |      R$ 138.465,24      |
+| 20% |      R$ 138.515,25      |
 
 ⠀
 
@@ -115,7 +115,7 @@ O orçamento leva em consideração os custos calculados e alguns riscos do proj
 
 |  Orçamento Estimado  |
 | -------------------- |
-|    R$ 138.465,24     |
+|    R$ 138.515,25     |
 
 ⠀
 
