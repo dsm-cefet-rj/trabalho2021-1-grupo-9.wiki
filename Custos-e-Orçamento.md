@@ -1,5 +1,7 @@
 ## Estimativa dos Custos
 
+### Contabilizando
+
 Contabilizando todos os custos do projeto.
 
 
@@ -16,7 +18,7 @@ Contabilizando todos os custos do projeto.
 |  Mídia Paga (Instagram)  |  Variado  |   R$ 80.000,00  |
 |         Domínio          |   Fixo    |    R$ 40,00     |
 
----
+### Pacotes de Trabalho e Atividades
 
 Avaliando os Pacotes de Trabalho baseado no [Business Case](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-9/wiki/Business-Case).
 
@@ -29,7 +31,6 @@ Avaliando os Pacotes de Trabalho baseado no [Business Case](https://github.com/d
 Total: **64 dias**
 
 Usando [DIAS x CARGA x QTD x HH] para o calculo e considerando uma carga horária (CARGA) de 6h por dia:
-
 
 **Planejamento e Prototipagem**
 
