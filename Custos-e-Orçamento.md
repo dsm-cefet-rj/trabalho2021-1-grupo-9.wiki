@@ -1,6 +1,6 @@
 ## Estimativa dos Custos
 
-### Contabilizando
+### Custos Necessários
 
 Contabilizando todos os custos do projeto.
 
