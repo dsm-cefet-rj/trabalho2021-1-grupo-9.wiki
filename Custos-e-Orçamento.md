@@ -82,6 +82,8 @@ O Time de Vendas não atua diretamente no desenvolvimento do projeto, portanto n
 | ---------- | ------------- |
 | Vendedores |  R$ 1.839,50  |
 
+⠀
+
 ---
 
 ## Estimativa do Orçamento
@@ -113,6 +115,8 @@ O orçamento leva em consideração os custos necessários e alguns riscos do pr
 |  Orçamento Estimado  |
 | -------------------- |
 |    R$ 138.245,25     |
+
+⠀
 
 ---
 
