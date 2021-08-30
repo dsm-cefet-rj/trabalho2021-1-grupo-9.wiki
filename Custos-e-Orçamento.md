@@ -79,7 +79,11 @@ Total: **R$ 3.939,73**
 ---
 
 ## Estimativa do Orçamento
-Os Custos Necessários são compostos da soma dos custos por Pacote de Trabalho e dos investimentos em Domínio (R$ 40/mês), por 2 meses, e em Marketing (R$ 80 mil) no terceiro mês.
+Os Custos Necessários são compostos da soma dos custos por Pacote de Trabalho, dos investimentos em:
+
+- Vendedores: R$ 1.900, por 2 meses
+- Domínio: R$ 40/mês, por 2 meses
+- Marketing R$ 80 mil, no terceiro mês
 
 Soma das Estimativas: (R$ 1.891,07 + R$ 4.412,50 + R$ 3.939,73) + (2 * R$ 40) + R$ 80.000 = **R$ 92.167,77**
 
