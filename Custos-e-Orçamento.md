@@ -60,4 +60,4 @@ Total: **R$ 3.939,73**
 
 ## Estimativa do Orçamento
 
-Refletindo nos [Riscos do Projeto](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-9/wiki/Business-Case#riscos-do-projeto)
+Refletindo nos [Riscos do Projeto](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-9/wiki/Business-Case#riscos-do-projeto), é estimado uma reserva de contingência para risco relativamente alta de 60%. Já para os Risco Desconhecidos, como há poucos, de 20%
