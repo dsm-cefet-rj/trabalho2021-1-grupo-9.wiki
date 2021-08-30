@@ -1,4 +1,4 @@
-# PROJETO 9 - Business Case
+## Introdução
 
 O Projeto de Plataforma de Doações de Itens é um projeto sem fins lucrativos que busca solucionar problemas de visibilidade de organizações de auxilio a pessoas carentes, além de simplificar o processo de doação para o doador. Como negócio, o Projeto possui como problemas atuais a inabilidade se manter estável financeiramente e há três opções que se encaixam como solução.
 
