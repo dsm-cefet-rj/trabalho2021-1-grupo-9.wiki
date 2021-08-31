@@ -93,7 +93,7 @@ Os Custos Necessários são compostos da soma dos custos por Pacote de Trabalho 
 - Custos do Site: R$ 40,00 + R$ 110,00/mês (2 meses) = R$ 260,00
 - Marketing R$ 80 mil, no terceiro mês
 
-Soma das Estimativas: (R$ 1.891,20 + R$ 4.412,80 + R$ 3.940,00 + R$ 1.189,50) + R$ 260,00 + R$ 80.000,00 = **R$ 11.693,50**
+Soma das Estimativas: (R$ 1.891,20 + R$ 4.412,80 + R$ 3.940,00 + R$ 1.189,50) + R$ 260,00 = **R$ 11.693,50**
 
 Refletindo nos [Riscos Conhecidos do Projeto](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-9/wiki/Business-Case#riscos-do-projeto), foi estimado uma reserva de contingência relacionada aos riscos conhecidos, relativamente alta, de 25%.
 
