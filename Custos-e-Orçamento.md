@@ -15,11 +15,11 @@ Contabilizando todos os custos do projeto.
 ⠀
 
 **Custos Adicionais**
-|          Recursos        |    Tipo   |      Mensal     |
+|          Recursos        |    Tipo   |      Valor      |
 | ------------------------ | --------- | --------------- |
-|  Mídia Paga (Instagram)  |  Variado  |   R$ 80.000,00  |
+|  Mídia Paga (Instagram)  |  Variado  | R$ 80.000,00/mês|
 |         Domínio          |   Fixo    |   R$ 40,00/ano  |
-|       Hospedagem         |   Fixo    |   R$ 110,00     |
+|       Hospedagem         |   Fixo    |  R$ 110,00/mês  |
 
 ⠀
 
