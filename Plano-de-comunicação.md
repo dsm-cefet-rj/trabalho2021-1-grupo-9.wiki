@@ -26,9 +26,9 @@
   </tr>
   <tr>
     <td>Relatório das atualizações</td>
-    <td>Programadores</td>
+    <td>Desenvolvedores</td>
     <td>MS Teams</td>
-    <td>Após concluir as atividades</td>
+    <td>Ao fim de cada sprint, conforme o necessário. Será disponibilizado no chat do MS Teams.</td>
     <td>Chamada de voz</td>
     <td>Gerentes do Projeto</td>
   </tr>
@@ -36,9 +36,9 @@
     <td>Relatório da inspeção</td>
     <td>Gerentes de projeto</td>
     <td>MS Teams</td>
-    <td>Após concluir as atividades</td>
+    <td>Após concluir das atividades</td>
     <td>Texto simples apontando <br>não conformidades.</td>
-    <td>Programadores</td>
+    <td>Desenvolvedores</td>
   </tr>
   <tr>
     <td>Solicitação de Mudança</td>
@@ -50,3 +50,5 @@
   </tr>
 </tbody>
 </table>
+<br>
+Link para o esquema no [Google Sheets](https://docs.google.com/spreadsheets/d/1JvQDsGpx6wt2rfPL1Q_V6VeKvxLkfXOvlfRVdYYnTZM/edit?usp=sharing)
