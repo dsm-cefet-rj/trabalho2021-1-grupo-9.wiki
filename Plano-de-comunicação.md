@@ -1,6 +1,6 @@
 # Esquema de Comunicações
 * **Nome do projeto:** Doação de itens para ONGs
-* **Nome dos gerentes:** Lucas Rangel, Matheus Cardoso, Matheus Moura, Nicole Vieira
+* **Nome dos gerentes:** Lucas Rangel, Matheus Cardoso, Matheus Moura, Nicole Santos
 * **Data:** 04-09-2021
 * **Nº da versão de documento:** 1.0
 <br>
