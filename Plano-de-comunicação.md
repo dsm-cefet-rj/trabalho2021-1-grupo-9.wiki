@@ -51,4 +51,5 @@
 </tbody>
 </table>
 <br>
+
 Link para o esquema no [Google Sheets](https://docs.google.com/spreadsheets/d/1JvQDsGpx6wt2rfPL1Q_V6VeKvxLkfXOvlfRVdYYnTZM/edit?usp=sharing)
