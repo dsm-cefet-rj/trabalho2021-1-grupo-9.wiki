@@ -90,7 +90,6 @@ O Time de Vendas não atua diretamente no desenvolvimento do projeto, portanto n
 Os Custos Necessários são compostos da soma dos custos por Pacote de Trabalho e também dos investimentos restantes:
 
 - Custos do Site: R$ 40,00 + R$ 110,00/mês (2 meses) = R$ 260,00
-- Marketing R$ 80 mil, no terceiro mês
 
 Soma das Estimativas: (R$ 1.891,20 + R$ 4.412,80 + R$ 3.940,00 + R$ 1.189,50) + R$ 260,00 = **R$ 11.693,50**
 
