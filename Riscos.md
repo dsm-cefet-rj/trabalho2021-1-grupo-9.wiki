@@ -7,8 +7,8 @@ Todas as análises partem da base estabelecida pelas definições da Probabilida
 
 Os Riscos foram analisados de duas formas: Qualitativa e Quantitativa.
 
-##Qualitativa
+## Qualitativa
 ![Quali](https://i.postimg.cc/hPpkVsf8/Quali.jpg)
 
-##Quantitativa
+## Quantitativa
 ![AQR](https://i.postimg.cc/mDfJT654/AQR.jpg)
